@@ -1,5 +1,6 @@
 # Secure Book Inventory System
-
+## secure_crud.zip
+-includes all php and word document files 
 ## Overview
 A secure PHP & MySQL CRUD system for managing book inventory with user authentication, sessions, and role-based access.
 
